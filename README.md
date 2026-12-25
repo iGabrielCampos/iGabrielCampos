@@ -102,7 +102,6 @@ Currently expanding my expertise in web architecture, RESTful API design, relati
 <!-- RECENT_ACTIVITY:START -->
 - ⭐ Starred [`BaaRai/ARTEX`](https://github.com/BaaRai/ARTEX)
 - ⭐ Starred [`TubeLabHQ/youtube-research-skills`](https://github.com/TubeLabHQ/youtube-research-skills)
-- 🔨 Pushed code to `main` in [`iGabrielCampos/projeto-integrador-frontend-Gabriel`](https://github.com/iGabrielCampos/projeto-integrador-frontend-Gabriel)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
